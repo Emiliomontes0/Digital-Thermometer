@@ -1,0 +1,2 @@
+source /Users/emiliomontes/Desktop/Embedded-Projects/Temperature/build/bootloader/gdbinit/symbols
+source /Users/emiliomontes/Desktop/Embedded-Projects/Temperature/build/bootloader/gdbinit/connect

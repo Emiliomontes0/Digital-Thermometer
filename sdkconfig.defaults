@@ -1,0 +1,2 @@
+# Suppress legacy I2C driver deprecation warning (driver/i2c.h)
+CONFIG_I2C_SUPPRESS_DEPRECATE_WARN=y
